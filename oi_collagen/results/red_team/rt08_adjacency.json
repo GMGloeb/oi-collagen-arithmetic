@@ -1,0 +1,32 @@
+{
+ "cv": [
+  {
+   "repeat": 0,
+   "frac_test_within_1_triplet_of_train": 0.12515802781289506,
+   "frac_within_2": 0.2604298356510746
+  },
+  {
+   "repeat": 1,
+   "frac_test_within_1_triplet_of_train": 0.1125158027812895,
+   "frac_within_2": 0.24146649810366624
+  },
+  {
+   "repeat": 2,
+   "frac_test_within_1_triplet_of_train": 0.11630847029077118,
+   "frac_within_2": 0.2402022756005057
+  },
+  {
+   "repeat": 3,
+   "frac_test_within_1_triplet_of_train": 0.11883691529709228,
+   "frac_within_2": 0.2667509481668774
+  },
+  {
+   "repeat": 4,
+   "frac_test_within_1_triplet_of_train": 0.13400758533501897,
+   "frac_within_2": 0.2806573957016435
+  }
+ ],
+ "holdout_frac_within_1_triplet_of_dev": 0.10222222222222223,
+ "max_units_per_triplet": 5,
+ "frac_dev_units_sharing_triplet": 0.7610619469026548
+}

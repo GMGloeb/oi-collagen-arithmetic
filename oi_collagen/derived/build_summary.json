@@ -1,0 +1,62 @@
+{
+ "helix": {
+  "COL1A1": {
+   "uniprot": "P02452",
+   "refseq_prefix": "NM_000088",
+   "length": 1464,
+   "helix_start": 179,
+   "helix_end": 1192,
+   "helix_triplets": 338,
+   "raw_gly_x_y_run_triplets": 338
+  },
+  "COL1A2": {
+   "uniprot": "P08123",
+   "refseq_prefix": "NM_000089",
+   "length": 1366,
+   "helix_start": 91,
+   "helix_end": 1104,
+   "helix_triplets": 338,
+   "raw_gly_x_y_run_triplets": 339
+  }
+ },
+ "clinvar_rows": 1195,
+ "clinvar_ref_checks": {
+  "ref_is_gly": 1195
+ },
+ "clinvar_in_helix": 1099,
+ "clinvar_by_gene": {
+  "COL1A1": 550,
+  "COL1A2": 645
+ },
+ "clinvar_condition_tags_weak": {
+  "II_perinatal_lethal": 124,
+  "III_severe": 107,
+  "IV_moderate": 129,
+  "I_mild": 620,
+  "EDS": 368,
+  "none": 317,
+  "OI_unspecified": 49
+ },
+ "clinvar_significance": {
+  "Pathogenic": 528,
+  "Likely pathogenic": 384,
+  "Pathogenic/Likely pathogenic": 154,
+  "Uncertain significance": 85,
+  "Conflicting classifications of pathogenicity": 30,
+  "-": 11,
+  "Likely benign": 2,
+  "Benign/Likely benign": 1
+ },
+ "clinvar_variant_class": {
+  "missense": 1166,
+  "nonsense": 29
+ },
+ "clinvar_missense_in_helix": 1079,
+ "gnomad_variant_class": {
+  "missense": 532,
+  "nonsense": 33
+ },
+ "gnomad_missense_in_helix": 396,
+ "gnomad_rows": 565,
+ "gnomad_in_helix": 419
+}

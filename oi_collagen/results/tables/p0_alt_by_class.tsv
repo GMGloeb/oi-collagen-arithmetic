@@ -1,0 +1,7 @@
+cls	A	C	D	E	R	S	V	W
+POP_only	24	10	3	2	9	23	7	0
+POS_only	101	103	186	53	146	193	152	4
+VUS_conflict	7	0	5	2	2	3	2	1
+XY_gly	0	0	2	2	3	3	2	0
+other	0	4	0	0	1	0	3	1
+overlap	11	4	12	2	6	42	3	0

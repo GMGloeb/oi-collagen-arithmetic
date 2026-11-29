@@ -1,0 +1,9 @@
+python 3.13.18 (Linux-6.18.44-fc-v880-x86_64-with-glibc2.39)
+numpy 2.5.3
+scipy 1.18.1
+pandas 3.0.5
+sklearn 1.9.1
+statsmodels 0.15.0
+matplotlib 3.11.2
+joblib 1.6.0
+BLAS threads: default; results are deterministic given the fixed seeds (checked by re-running).

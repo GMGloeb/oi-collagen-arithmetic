@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+oi_collagen/results/tables/p4_calibration_checkpoint.json
+paper/build/node_modules/

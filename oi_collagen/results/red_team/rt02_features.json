@@ -1,0 +1,83 @@
+{
+ "check_cq_closed_form_vs_cosine": 1.3322676295501878e-13,
+ "check_lstsq_vs_dft_qdivN": 1.7763568394002505e-14,
+ "n_f1_columns": 360,
+ "f1_sample": {
+  "n": 600,
+  "max_abs_diff": 1.887379141862766e-15,
+  "n_absdiff_gt_1e-9": 0,
+  "both_nan": 56,
+  "one_nan_only": 0,
+  "n_q_divides_N": 192
+ },
+ "f1_primary_all_units_max_abs_diff_lstsq_route": 6.661338147750939e-16,
+ "f1_primary_both_nan_cells": 18,
+ "f1_primary_nan_count_in_table": {
+  "f1_pro_w36_q3": 0,
+  "f1_pro_w36_q6": 0,
+  "f1_pro_w36_q9": 0,
+  "f1_charge_w36_q3": 6,
+  "f1_charge_w36_q6": 6,
+  "f1_charge_w36_q9": 6
+ },
+ "f2_max_abs_diff": 1.1102230246251565e-16,
+ "b2_context_sample200_max_abs_diff": 0,
+ "PC1": {
+  "COL1A1": {
+   "full_q3_share_mine": 0.9868100552086558,
+   "full_q3_share_analyst": 0.9868100552086649,
+   "min_window_mine": {
+    "w18": 0.8051948051948049,
+    "w36": 0.88963210702341,
+    "w72": 0.884615384615385
+   },
+   "min_window_analyst": {
+    "w18": 0.8051948051948052,
+    "w36": 0.8896321070234102,
+    "w72": 0.884615384615383
+   },
+   "lattice_full_q3_mine": 1.0000000000000002
+  },
+  "COL1A2": {
+   "full_q3_share_mine": 0.9868100552086557,
+   "full_q3_share_analyst": 0.9868100552086647,
+   "min_window_mine": {
+    "w18": 0.8051948051948049,
+    "w36": 0.88963210702341,
+    "w72": 0.9412765957446814
+   },
+   "min_window_analyst": {
+    "w18": 0.8051948051948052,
+    "w36": 0.8896321070234102,
+    "w72": 0.9412765957446796
+   },
+   "lattice_full_q3_mine": 1.0000000000000002
+  }
+ },
+ "PC2_obs_234": {
+  "COL1A1": {
+   "R1_mine": 1.6781208385470827,
+   "R1_analyst": 1.6781208385470812,
+   "R2_mine": 1.3074753457219979,
+   "R2_dim": 231,
+   "R2_dim_expected_sum_phi": 231,
+   "R2_analyst": 1.3074753457219987,
+   "F2_mine": 102.79928136376077,
+   "F2_analyst": 102.79928136376066,
+   "L_mine": 274.95505234410547,
+   "L_analyst": 274.95505234410547
+  },
+  "COL1A2": {
+   "R1_mine": 1.0317479386451716,
+   "R1_analyst": 1.0317479386451716,
+   "R2_mine": 1.2864998768399485,
+   "R2_dim": 231,
+   "R2_dim_expected_sum_phi": 231,
+   "R2_analyst": 1.286499876839948,
+   "F2_mine": 124.52126937178086,
+   "F2_analyst": 124.52126937178083,
+   "L_mine": 326.68373463814294,
+   "L_analyst": 326.68373463814294
+  }
+ }
+}

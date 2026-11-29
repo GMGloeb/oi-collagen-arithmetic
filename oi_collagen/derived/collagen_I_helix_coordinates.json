@@ -1,0 +1,20 @@
+{
+ "COL1A1": {
+  "uniprot": "P02452",
+  "refseq_prefix": "NM_000088",
+  "length": 1464,
+  "helix_start": 179,
+  "helix_end": 1192,
+  "helix_triplets": 338,
+  "raw_gly_x_y_run_triplets": 338
+ },
+ "COL1A2": {
+  "uniprot": "P08123",
+  "refseq_prefix": "NM_000089",
+  "length": 1366,
+  "helix_start": 91,
+  "helix_end": 1104,
+  "helix_triplets": 338,
+  "raw_gly_x_y_run_triplets": 339
+ }
+}

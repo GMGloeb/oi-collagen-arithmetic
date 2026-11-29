@@ -1,0 +1,97 @@
+{
+ "rebuild_dir": "/home/claude/repo/oi-collagen-arithmetic/oi_collagen/results",
+ "working_dir": "/home/claude/mmd/oi_collagen/results",
+ "finished_utc": "2026-11-29T06:33Z",
+ "runtime_min": 52.61666666666667,
+ "step_seconds": {
+  "p0_audit": 4,
+  "p1_controls": 34,
+  "p3_confirm": 1369,
+  "p3_h3": 7,
+  "p4_explore": 354,
+  "p4_period_scan": 814,
+  "p4_calibration": 573,
+  "update_ledger": 0,
+  "figures": 2
+ },
+ "n_compared": 17,
+ "n_identical": 15,
+ "n_equal_values": 2,
+ "n_different": 0,
+ "files": [
+  {
+   "file": "p0_alt_by_class.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "p0_audit.json",
+   "status": "equal values",
+   "diffs": [],
+   "keys_only_in_one": [
+    "pop_ac_distribution_glyxy_only"
+   ]
+  },
+  {
+   "file": "p1_controls.json",
+   "status": "identical"
+  },
+  {
+   "file": "p1_pc2_scan.json",
+   "status": "identical"
+  },
+  {
+   "file": "p3_deltas.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "p3_h3.json",
+   "status": "identical"
+  },
+  {
+   "file": "p3_metrics.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "p3_oof_primary_lr.npz",
+   "status": "identical"
+  },
+  {
+   "file": "p3_oof_primary_units.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "p3_results.json",
+   "status": "equal values",
+   "diffs": [],
+   "keys_only_in_one": []
+  },
+  {
+   "file": "p4_calibration.json",
+   "status": "identical"
+  },
+  {
+   "file": "p4_explore.json",
+   "status": "identical"
+  },
+  {
+   "file": "p4_period_scan.json",
+   "status": "identical"
+  },
+  {
+   "file": "position_features_COL1A1.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "position_features_COL1A2.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "site_features.tsv",
+   "status": "identical"
+  },
+  {
+   "file": "units.tsv",
+   "status": "identical"
+  }
+ ]
+}

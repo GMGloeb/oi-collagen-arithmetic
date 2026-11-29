@@ -1,0 +1,26 @@
+{
+ "n_sites": 286,
+ "n_marks": 32,
+ "T_mine": 1.4047639920342887,
+ "argmax_q_mine": 53,
+ "T_analyst": 1.4047639920342883,
+ "argmax_q_analyst": 53,
+ "max_abs_diff_spectrum_vs_analyst": 1.1102230246251565e-15,
+ "p_relabel_mine_2000": 0.9985007496251874,
+ "p_relabel_analyst": 0.9981001899810019,
+ "p_block_mine_2000": 0.9980009995002499,
+ "p_block_analyst": 0.9978002199780022,
+ "null_relabel_q95_mine": 2.439904570287902,
+ "null_relabel_q95_analyst": 2.4906370476551087,
+ "T_dft_mine": 3.85722117424379,
+ "argmax_q_dft_mine": 24,
+ "T_dft_analyst": 3.8572211742437896,
+ "low_frequency_share_mine": 0.05270007871333617,
+ "marks_by_quarter": [
+  1,
+  13,
+  7,
+  11
+ ],
+ "p_lower_tail_relabel": 0.001999000499750125
+}

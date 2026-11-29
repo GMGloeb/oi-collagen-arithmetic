@@ -1,0 +1,263 @@
+{
+ "checksums_oi_collagen": {
+  "ok": 16,
+  "bad": 0,
+  "missing": []
+ },
+ "rebuild_identical": {
+  "COL1A1_residues.tsv": true,
+  "COL1A2_residues.tsv": true,
+  "build_summary.json": true,
+  "clinvar_gly_substitutions_COL1A1_COL1A2.tsv": true,
+  "collagen_I_helix_coordinates.json": true,
+  "gnomad_v4_gly_substitutions_COL1A1_COL1A2.tsv": true
+ },
+ "brief_counts": {
+  "clinvar_raw_rows": 37116,
+  "clinvar_assemblies": {
+   "GRCh37": 18608,
+   "GRCh38": 18497,
+   "na": 10,
+   "NCBI36": 1
+  },
+  "clinvar_gene_symbols": 24,
+  "gnomad_variants": {
+   "COL1A1": 8923,
+   "COL1A2": 9445
+  },
+  "clinvar_gly_rows": 1195,
+  "clinvar_missense": 1166,
+  "clinvar_missense_helix": 1079,
+  "clinvar_nonsense": 29,
+  "clinvar_ref_match": 1195,
+  "gnomad_gly_rows": 565,
+  "gnomad_missense": 532,
+  "gnomad_missense_helix": 396,
+  "gnomad_nonsense": 33
+ },
+ "brief_counts_mismatch": {},
+ "COL1A1_helix": {
+  "start": 179,
+  "end": 1192,
+  "len": 1014,
+  "gly_every_third": true,
+  "n_pro": 236,
+  "first_triplets": "GPMGPSGPRGLP",
+  "last_triplets": "GPPGPPGPPGPP"
+ },
+ "COL1A2_helix": {
+  "start": 91,
+  "end": 1104,
+  "len": 1014,
+  "gly_every_third": true,
+  "n_pro": 203,
+  "first_triplets": "GPMGLMGPRGPP",
+  "last_triplets": "GPPGPPGPPGVS"
+ },
+ "COL1A1_flanks": {
+  "before": "YDEKSTGGISVP",
+  "after": "SAGFDFSFLPQP"
+ },
+ "COL1A2_flanks": {
+  "before": "AQYDGKGVGLGP",
+  "after": "GGGYDFGYDGDF"
+ },
+ "units_total": 1139,
+ "class_counts": {
+  "COL1A1": {
+   "POP_only": 12,
+   "POS_only": 430,
+   "VUS_conflict": 7,
+   "XY_gly": 6,
+   "other": 5,
+   "overlap": 24
+  },
+  "COL1A2": {
+   "POP_only": 66,
+   "POS_only": 508,
+   "VUS_conflict": 15,
+   "XY_gly": 6,
+   "other": 4,
+   "overlap": 56
+  }
+ },
+ "class_counts_all": {
+  "POS_only": 938,
+  "overlap": 80,
+  "POP_only": 78,
+  "VUS_conflict": 22,
+  "XY_gly": 12,
+  "other": 9
+ },
+ "pos_crit_only_vs_pop": 866,
+ "pop_only_ac_ge2": 24,
+ "pop_ac_distribution": {
+  "n": 168,
+  "singletons": 110,
+  "frac_singleton": 0.6547619047619048,
+  "ac_2_4": 31,
+  "ac_5_plus": 27,
+  "max": 214,
+  "pop_only_frac_singleton": 0.6923076923076923,
+  "overlap_frac_singleton": 0.6375,
+  "frac_pop_also_plp": 0.47619047619047616
+ },
+ "pop_ac_distribution_glyxy_only": {
+  "n": 158,
+  "singletons": 105,
+  "frac_singleton": 0.6645569620253164,
+  "pct_singleton": 66.45569620253164,
+  "n_also_plp": 80,
+  "pct_also_plp": 50.63291139240506
+ },
+ "transition_fraction_by_class": {
+  "POP_only": {
+   "frac_ts": 0.4230769230769231,
+   "n": 78
+  },
+  "POS_only": {
+   "frac_ts": 0.5309168443496801,
+   "n": 938
+  },
+  "VUS_conflict": {
+   "frac_ts": 0.45454545454545453,
+   "n": 22
+  },
+  "XY_gly": {
+   "frac_ts": 0.75,
+   "n": 12
+  },
+  "other": {
+   "frac_ts": 0.1111111111111111,
+   "n": 9
+  },
+  "overlap": {
+   "frac_ts": 0.7625,
+   "n": 80
+  }
+ },
+ "ts_ambiguous_units": 13,
+ "pos_review_status": {
+  "criteria provided, single submitter": 623,
+  "criteria provided, multiple submitters, no conflicts": 309,
+  "no assertion criteria provided": 77,
+  "criteria provided, multiple submitters, no conflicts|criteria provided, single submitter": 8,
+  "criteria provided, single submitter|no assertion criteria provided": 1
+ },
+ "COL1A1_lethal_tags_among_POS": {
+  "lethal_specific_plp": 50,
+  "lethal_any_plp": 63,
+  "n_pos": 454
+ },
+ "COL1A2_lethal_tags_among_POS": {
+  "lethal_specific_plp": 35,
+  "lethal_any_plp": 58,
+  "n_pos": 564
+ },
+ "weak_tag_vs_strict_lethal_rows": {
+  "noII/not": 955,
+  "weakII/lethal_any": 122,
+  "weakII/not": 1,
+  "noII/lethal_any": 1
+ },
+ "holdout_blocks": {
+  "COL1A1": [
+   0,
+   20,
+   21,
+   22,
+   26,
+   31,
+   32
+  ],
+  "COL1A2": [
+   10,
+   11,
+   15,
+   17,
+   22,
+   29,
+   30
+  ]
+ },
+ "holdout_triplet_ranges": {
+  "COL1A1": [
+   [
+    1,
+    10
+   ],
+   [
+    201,
+    210
+   ],
+   [
+    211,
+    220
+   ],
+   [
+    221,
+    230
+   ],
+   [
+    261,
+    270
+   ],
+   [
+    311,
+    320
+   ],
+   [
+    321,
+    330
+   ]
+  ],
+  "COL1A2": [
+   [
+    101,
+    110
+   ],
+   [
+    111,
+    120
+   ],
+   [
+    151,
+    160
+   ],
+   [
+    171,
+    180
+   ],
+   [
+    221,
+    230
+   ],
+   [
+    291,
+    300
+   ],
+   [
+    301,
+    310
+   ]
+  ]
+ },
+ "class_counts_by_split": {
+  "dev": {
+   "POP_only": 65,
+   "POS_only": 726,
+   "VUS_conflict": 16,
+   "XY_gly": 8,
+   "other": 8,
+   "overlap": 65
+  },
+  "holdout": {
+   "POP_only": 13,
+   "POS_only": 212,
+   "VUS_conflict": 6,
+   "XY_gly": 4,
+   "other": 1,
+   "overlap": 15
+  }
+ }
+}
