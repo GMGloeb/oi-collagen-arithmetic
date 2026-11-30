@@ -58,13 +58,13 @@ The study has limitations. There are no patient-level outcomes in the data, so t
 Conclusions
 Exact-period descriptors of the collagen I helix sequence and the D-period phase of a site did not separate ClinVar pathogenic from gnomAD-only glycine substitutions beyond chain and substituting residue. The specific D-period was no better than arbitrary periods, and the variability of feature-addition comparisons was larger than standard bootstrap intervals indicated. The data, code, frozen analysis plan and log of every test are available in a public repository, so the analysis can be repeated when outcome-annotated data become available.
 Data availability statement
-The data analysed are public: ClinVar (variant summary file dated 23 November 2026), gnomAD v4 and UniProt entries P02452 and P08123. The extracted tables, analysis code, frozen analysis plan, positive-control specification, research log, transfer cards, test log and all outputs are available at https://github.com/GMGloeb/oi-collagen-arithmetic [repository to be made public on submission].
+The data analysed are public: ClinVar (variant summary file dated 23 November 2026), gnomAD v4 and UniProt entries P02452 and P08123. The extracted tables, analysis code, frozen analysis plan, positive-control specification, research log, transfer cards, test log and all outputs are available at https://github.com/GMGloeb/oi-collagen-arithmetic.
 Ethics statement
 The study used only public, de-identified summary data and did not require ethical approval.
 Conflicts of interest
-[To be completed by the author.]
+The author declares no conflicts of interest.
 Funding
-[To be completed by the author.]
+This research received no specific funding.
 Acknowledgments
 We thank the submitters to ClinVar and the gnomAD and UniProt teams for making their data public. Use of a large language model is described in Methods.
 Author contributions

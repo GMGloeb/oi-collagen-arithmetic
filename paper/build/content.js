@@ -8,8 +8,8 @@ const title =
 const runningTitle = "Collagen I periodicity and glycine substitutions";
 
 const authors = "Garrett M. Gloeb^1^";
-const affiliations = ["^1^ [Affiliation to be completed by the author]"];
-const correspondence = "Correspondence: Garrett M. Gloeb, [postal address and e-mail to be completed by the author]";
+const affiliations = ["^1^ University of Nebraska Medical Center, Omaha, Nebraska, USA"];
+const correspondence = "Correspondence: Garrett M. Gloeb, e-mail: garrettgloeb@gmail.com";
 const keywords = "collagen type I; osteogenesis imperfecta; glycine substitution; Ramanujan sums; population variation; variant interpretation";
 
 const abstract =
@@ -98,13 +98,13 @@ const body = [
 // ---------------------------------------------------------------------------------------------------------------
 const backMatter = [
   { h1: "Data availability statement" },
-  { p: "The data analysed are public: ClinVar (variant summary file dated 23 November 2026), gnomAD v4 and UniProt entries P02452 and P08123. The extracted tables, analysis code, frozen analysis plan, positive-control specification, research log, transfer cards, test log and all outputs are available at https://github.com/GMGloeb/oi-collagen-arithmetic [repository to be made public on submission]." },
+  { p: "The data analysed are public: ClinVar (variant summary file dated 23 November 2026), gnomAD v4 and UniProt entries P02452 and P08123. The extracted tables, analysis code, frozen analysis plan, positive-control specification, research log, transfer cards, test log and all outputs are available at https://github.com/GMGloeb/oi-collagen-arithmetic." },
   { h1: "Ethics statement" },
   { p: "The study used only public, de-identified summary data and did not require ethical approval." },
   { h1: "Conflicts of interest" },
-  { p: "[To be completed by the author.]" },
+  { p: "The author declares no conflicts of interest." },
   { h1: "Funding" },
-  { p: "[To be completed by the author.]" },
+  { p: "This research received no specific funding." },
   { h1: "Acknowledgments" },
   { p: "We thank the submitters to ClinVar and the gnomAD and UniProt teams for making their data public. Use of a large language model is described in Methods." },
   { h1: "Author contributions" },

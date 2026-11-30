@@ -28,6 +28,8 @@ DATA_PACK_README.md        description of the original data pack (both projects;
 MANIFEST.sha256            checksums of the original data pack (the oi_collagen/ entries are verified by the pipeline)
 templates/                 pre-registration, transfer-card and ledger templates
 requirements.txt           Python packages (versions used)
+LICENSE                    MIT licence (code)
+LICENSE-CC-BY-4.0.txt      CC BY 4.0 licence (text, tables, figures, manuscript)
 oi_collagen/
   AGENT_BRIEF.md           data dictionary and caveats
   PROTOCOL.md              study protocol for project #3
@@ -94,4 +96,14 @@ for review before any submission.
 
 ## Licence
 
-No licence has been chosen yet. Add one before making the repository public (data files keep their own terms, above).
+Copyright (c) 2026 Garrett M. Gloeb. Three sets of terms apply:
+
+- **Code: MIT** ([`LICENSE`](LICENSE)). This covers the Python, JavaScript and build files:
+  `oi_collagen/build_gly_tables.py`, `oi_collagen/results/code/`, the `.py` files in `oi_collagen/results/red_team/`,
+  the scripts and `package.json` in `paper/build/`, and `requirements.txt`.
+- **Everything else written for this project: CC BY 4.0** ([`LICENSE-CC-BY-4.0.txt`](LICENSE-CC-BY-4.0.txt)). This
+  covers the manuscript, report, protocols, pre-registration, logs, ledger, transfer cards, red-team review, templates,
+  tables and figures. Please cite the repository or the manuscript when you reuse them.
+- **Third-party data keep their own terms.** The files in `oi_collagen/raw/` are copies of ClinVar, gnomAD and UniProt
+  records (see "Data sources and citation" above; UniProt is CC BY 4.0). The tables in `oi_collagen/derived/` are built
+  from them, so the source terms and citations apply to them as well.
