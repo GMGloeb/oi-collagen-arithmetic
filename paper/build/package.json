@@ -1,1 +1,0 @@
-{ "name": "oi-collagen-manuscript-build", "private": true, "dependencies": { "docx": "^9.8.1" } }
