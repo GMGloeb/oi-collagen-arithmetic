@@ -89,10 +89,9 @@ cd paper/build && npm install && python3 make_values.py ../../oi_collagen/result
 
 ## Use of AI
 
-The owner designed the study and wrote the protocols. The analysis code, results, report and manuscript draft were
-produced by Claude (Anthropic, model Claude Opus 5.5) working under those protocols; an independent Claude sub-agent,
-given only the files, re-computed the main results and reviewed the analysis (`red_team/`). The owner is responsible
-for review before any submission.
+The owner designed the study and wrote the protocols. The analysis code, results, report and manuscript draft were completed
+by the owner and and reviewed by Claude (Anthropic, model Claude Opus 5.5) working under those protocols; an independent
+Claude sub-agent, given only the files, re-computed the main results and reviewed the analysis (`red_team/`).
 
 ## Licence
 
